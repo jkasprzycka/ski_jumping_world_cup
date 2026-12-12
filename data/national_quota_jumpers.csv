@@ -1,0 +1,37 @@
+first_name,last_name,country,strength,consistency,style_skill,wind_skill
+Benjamin,Oestvold,NOR,1.041,0.043,17.8,1.08
+Robin,Pedersen,NOR,1.033,0.044,17.7,1.06
+Adrian Thon,Gundersrud,NOR,1.027,0.045,17.6,1.04
+Soelve Jokerud,Strand,NOR,1.020,0.046,17.4,1.03
+Lukas,Haagen,AUT,1.038,0.043,17.8,1.07
+Simon,Steinberger,AUT,1.035,0.043,17.7,1.06
+Jakob,Steinberger,AUT,1.032,0.044,17.7,1.05
+Markus,Mueller,AUT,1.030,0.044,17.6,1.05
+Piotr,Zyla,POL,1.032,0.046,17.6,1.09
+Aleksander,Zniszczol,POL,1.034,0.044,17.6,1.07
+Kamil,Waszek,POL,1.028,0.045,17.5,1.05
+Szymon,Sarniak,POL,1.022,0.046,17.4,1.03
+Constantin,Schmid,GER,1.032,0.044,17.7,1.04
+Karl,Geiger,GER,1.031,0.044,17.9,1.03
+Martin,Hamann,GER,1.024,0.045,17.5,1.03
+Luca,Roth,GER,1.020,0.046,17.4,1.02
+Rok,Masle,SLO,1.034,0.044,17.7,1.06
+Ziga,Jancar,SLO,1.028,0.045,17.5,1.04
+Enej,Faletic,SLO,1.024,0.046,17.4,1.03
+Ziga,Jelar,SLO,1.022,0.046,17.6,1.04
+Simon,Ammann,SUI,1.026,0.046,17.3,1.06
+Yanick,Wasser,SUI,1.020,0.046,17.4,1.02
+Marius,Sieber,SUI,1.015,0.047,17.2,1.01
+Felix,Trunz,SUI,1.012,0.048,17.2,1.00
+Junshiro,Kobayashi,JPN,1.031,0.045,17.7,1.05
+Keiichi,Sato,JPN,1.025,0.046,17.6,1.03
+Sakutaro,Kobayashi,JPN,1.021,0.046,17.4,1.02
+Tomofumi,Naito,JPN,1.018,0.047,17.3,1.02
+Eetu,Nousiainen,FIN,1.023,0.046,17.4,1.04
+Vilho,Palosaari,FIN,1.017,0.047,17.3,1.02
+Tomas,Kuisma,FIN,1.013,0.048,17.2,1.01
+Paavo,Romppainen,FIN,1.010,0.049,17.1,1.00
+Erik,Belshaw,USA,1.023,0.046,17.4,1.04
+Andrew,Urlaub,USA,1.016,0.047,17.3,1.02
+Decker,Dean,USA,1.014,0.048,17.2,1.02
+Casey,Larson,USA,1.012,0.048,17.1,1.01
