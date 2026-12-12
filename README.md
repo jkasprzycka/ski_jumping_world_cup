@@ -1,0 +1,17 @@
+# Symulacja sezonu Pucharu Świata w skokach narciarskich (2026/2027)
+
+Projekt realizujący symulację sezonu Pucharu Świata w skokach narciarskich 2026/2027.
+
+## Funkcjonalności
+- **Struktury danych:** Program przechowuje dane o skoczkach, konkursach, wietrze i wynikach w dedykowanych strukturach oraz obsługuje skocznie normalne, duże i mamucie.
+- **Oficjalne zasady FIS:** dwie serie konkursowe (awans najlepszej 30), odrzucanie skrajnych not z 5 ocen sędziów, przeliczniki za punkt K (2.0 pkt/m na NH, 1.8 pkt/m na LH, 1.2 pkt/m na FH) oraz punktacja PŚ (100, 80, 60, ..., 1).
+- **Realistyczna losowość:** odległość zależna od siły zawodnika względem punktu K (`strength * K`), jego powtarzalności (`consistency`), wiatru pod narty/w plecy (`windSkill`), lotności obiektu (`flightProfile`) oraz stylu (`styleSkill`).
+- **Kwota krajowa (max 2 razy na kraj) i mechanizm wymiany:** w maksymalnie 2 losowych konkursach u siebie gospodarz wystawia 4 dodatkowych skoczków z puli Pucharu Kontynentalnego / FIS Cup. Jeśli skoczek z kwoty krajowej zajmie wyższe miejsce niż zawodnik z podstawowej kadry tego samego kraju, następuje wymiana między podstawową stawką PŚ a kwotą krajową.
+- **Wielowątkowa symulacja Monte Carlo (`std::thread`):** oblicza prawdopodobieństwo zdobycia Kryształowej Kuli, miejsca na podium, miejsca w TOP 10 oraz średnią liczbę awansów z kwoty krajowej i eksportuje pełną tabelę do `results_summary.csv`.
+
+## Budowanie projektu (CMake)
+Zalecany jest tryb `Release`, aby symulacja `1 000 000` sezonów wykonała się w kilka sekund:
+
+```bash
+cmake -S ski_jumping -B ski_jumping_build -DCMAKE_BUILD_TYPE=Release
+cmake --build ski_jumping_build

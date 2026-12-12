@@ -1,0 +1,8 @@
+*configure.bat
+*build.bat
+*_build/
+build/
+*.docx
+*.pdf
+.vscode/
+results_*.csv
