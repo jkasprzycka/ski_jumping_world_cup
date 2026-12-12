@@ -10,8 +10,33 @@ Projekt realizujący symulację sezonu Pucharu Świata w skokach narciarskich 20
 - **Wielowątkowa symulacja Monte Carlo (`std::thread`):** oblicza prawdopodobieństwo zdobycia Kryształowej Kuli, miejsca na podium, miejsca w TOP 10 oraz średnią liczbę awansów z kwoty krajowej i eksportuje pełną tabelę do `results_summary.csv`.
 
 ## Budowanie projektu (CMake)
-Zalecany jest tryb `Release`, aby symulacja `1 000 000` sezonów wykonała się w kilka sekund:
+Zalecany jest tryb `Release`, aby symulacja wielu sezonów wykonała się w kilka sekund. W tym celu należy otworzyć terminal w głównym folderze projektu i wykonać poniższe polecenia:
 
 ```bash
-cmake -S ski_jumping -B ski_jumping_build -DCMAKE_BUILD_TYPE=Release
+cmake -S ski_jumping -B ski_jumping_build -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release
 cmake --build ski_jumping_build
+```
+
+## Uruchomienie symulacji
+Po zbudowaniu projektu uruchomić plik wykonywalny z poziomu konsoli:
+
+- **Podgląd 1 sezonu krok po kroku** (wyświetlenie zwycięzców kolejnych konkursów oraz wymian z kwoty krajowej):
+  ```powershell
+  .\ski_jumping_build\ski_jumping_sim.exe 1 data --verbose
+  ```
+
+- **Symulacja wielu sezonów** (np. `100000` lub `1000000` – obliczenie prawdopodobieństwa zdobycia Kryształowej Kuli, podium i Top 10):
+  ```powershell
+  .\ski_jumping_build\ski_jumping_sim.exe 100000 data
+  ```
+
+- **Symulacja bez kwoty krajowej** (stała stawka PŚ przez cały sezon, bez wymian zawodników):
+  ```powershell
+  .\ski_jumping_build\ski_jumping_sim.exe 100000 data --no-quota
+  ```
+
+Po zakończeniu obliczeń w konsoli wyświetli się Top 25 klasyfikacji generalnej, a pełna tabela dla wszystkich zawodników zostanie zapisana w pliku `results_summary.csv`.
+
+## Format plików wejściowych (`data/`)
+- `calendar_26_27.csv`: `city,country,hill_name,k_point,hill_size,hill_type,flight_profile`
+- `world_cup_jumpers.csv` oraz `national_quota_jumpers.csv`: `first_name,last_name,country,strength,consistency,style_skill,wind_skill`
