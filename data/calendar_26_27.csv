@@ -1,0 +1,28 @@
+city,country,hill_name,k_point,hill_size,hill_type,flight_profile
+Lillehammer,NOR,Lysgardsbakken,123.0,140.0,LH,0.80
+Lillehammer,NOR,Lysgardsbakken,123.0,140.0,LH,0.80
+Ruka,FIN,Rukatunturi,120.0,142.0,LH,0.85
+Ruka,FIN,Rukatunturi,120.0,142.0,LH,0.85
+Wisla,POL,Malinka,120.0,134.0,LH,0.85
+Wisla,POL,Malinka,120.0,134.0,LH,0.85
+Titisee-Neustadt,GER,Hochfirstschanze,125.0,142.0,LH,0.80
+Titisee-Neustadt,GER,Hochfirstschanze,125.0,142.0,LH,0.80
+Engelberg,SUI,Gross-Titlis,125.0,140.0,LH,0.25
+Engelberg,SUI,Gross-Titlis,125.0,140.0,LH,0.25
+Oberstdorf,GER,Schattenbergschanze,120.0,137.0,LH,0.55
+Garmisch-Partenkirchen,GER,Olympiaschanze,125.0,142.0,LH,0.60
+Innsbruck,AUT,Bergiselschanze,120.0,128.0,LH,0.20
+Bischofshofen,AUT,Paul-Ausserleitner,125.0,142.0,LH,0.75
+Zakopane,POL,Wielka Krokiew,125.0,140.0,LH,0.60
+Sapporo,JPN,Okurayama,123.0,137.0,LH,0.70
+Sapporo,JPN,Okurayama,123.0,137.0,LH,0.70
+Willingen,GER,Muehlenkopfschanze,130.0,147.0,LH,0.95
+Willingen,GER,Muehlenkopfschanze,130.0,147.0,LH,0.95
+Lake Placid,USA,MacKenzie Intervale,115.0,128.0,LH,0.35
+Lahti,FIN,Salpausselka,90.0,100.0,NH,0.20
+Vikersund,NOR,Vikersundbakken,200.0,240.0,FH,1.50
+Vikersund,NOR,Vikersundbakken,200.0,240.0,FH,1.50
+Oslo,NOR,Holmenkollen,120.0,134.0,LH,0.65
+Oslo,NOR,Holmenkollen,120.0,134.0,LH,0.65
+Planica,SLO,Letalnica,200.0,240.0,FH,1.50
+Planica,SLO,Letalnica,200.0,240.0,FH,1.50
